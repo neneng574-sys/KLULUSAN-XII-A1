@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengumuman Kelulusan | SMA Negeri 1 Tayan Hilir</title>
+    <!-- Tailwind CSS untuk styling yang cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi warna pastel kustom -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pastel: {
+                            blue: '#D0E8FF',
+                            pink: '#FFD1DC',
+                            purple: '#E6D8FF',
+                            green: '#D4F0F0',
+                            yellow: '#FFF0D4',
+                            text: '#4A4A4A'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Animasi Transisi Halaman */
+        .fade-in {
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Animasi Mengambang untuk Karakter Siswa */
+        .float-anim {
+            animation: float 3s ease-in-out infinite;
+        }
+        .float-anim-delay {
+            animation: float 3s ease-in-out infinite;
+            animation-delay: 1.5s;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Styling khusus untuk cetak dokumen (Print) */
+        @media print {
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-area {
+                width: 100%;
+                border: none;
+                box-shadow: none;
+                padding: 0;
+            }
+            .print-header {
+                display: block !important;
+                text-align: center;
+                border-bottom: 3px solid black;
+                padding-bottom: 10px;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-pastel-blue via-pastel-purple to-pastel-pink min-h-screen font-sans text-pastel-text flex items-center justify-center p-4">
+
+    <!-- Container Utama Aplikasi -->
+    <div id="app-container" class="bg-white/80 backdrop-blur-md shadow-xl rounded-3xl w-full max-w-2xl p-6 sm:p-10 relative overflow-hidden print-area border border-white">
+        
+        <!-- Ornamen Dekoratif Latar Belakang -->
+        <div class="absolute -top-20 -left-20 w-40 h-40 bg-pastel-pink rounded-full mix-blend-multiply filter blur-2xl opacity-70 no-print"></div>
+        <div class="absolute -bottom-20 -right-20 w-40 h-40 bg-pastel-blue rounded-full mix-blend-multiply filter blur-2xl opacity-70 no-print"></div>
+
+        <!-- Header untuk Tampilan Cetak (SKL) -->
+        <div class="print-header hidden text-center">
+            <h1 class="text-2xl font-bold uppercase">PEMERINTAH PROVINSI KALIMANTAN BARAT</h1>
+            <h2 class="text-xl font-bold uppercase">DINAS PENDIDIKAN DAN KEBUDAYAAN</h2>
+            <h3 class="text-3xl font-bold uppercase mt-2">SMA NEGERI 1 TAYAN HILIR</h3>
+            <p class="text-sm mt-1 border-t border-black pt-2">Surat Keterangan Lulus (SKL) Tahun Ajaran 2025/2026</p>
+        </div>
+
+        <!-- Header Web dengan Animasi Siswa -->
+        <div class="text-center mb-6 no-print z-10 relative">
+            <!-- Ilustrasi Siswa SVG -->
+            <div class="flex justify-center items-end gap-4 mb-4">
+                <!-- Karakter Siswa Laki-laki -->
+                <svg class="w-20 h-24 sm:w-24 sm:h-28 float-anim" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="35" r="20" fill="#FFDBAC" /> <!-- Wajah -->
+                    <path d="M35 25 Q50 10 65 25" fill="#2D2D2D" /> <!-- Rambut -->
+                    <rect x="30" y="55" width="40" height="60" rx="5" fill="#FFFFFF" /> <!-- Kemeja Putih -->
+                    <path d="M45 55 L50 80 L55 55 Z" fill="#7D9EC0" /> <!-- Dasi Abu-abu -->
+                    <rect x="30" y="105" width="40" height="15" fill="#7D9EC0" /> <!-- Celana Abu-abu -->
+                </svg>
+
+                <!-- Ikon Buku di Tengah -->
+                <div class="bg-white p-3 rounded-full shadow-md self-center">
+                    <svg class="w-10 h-10 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                    </svg>
+                </div>
+
+                <!-- Karakter Siswi Perempuan -->
+                <svg class="w-20 h-24 sm:w-24 sm:h-28 float-anim-delay" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="35" r="20" fill="#FFDBAC" /> <!-- Wajah -->
+                    <path d="M30 35 Q50 5 70 35 L75 60 L25 60 Z" fill="#2D2D2D" /> <!-- Rambut -->
+                    <rect x="30" y="55" width="40" height="60" rx="5" fill="#FFFFFF" /> <!-- Kemeja Putih -->
+                    <path d="M30 100 Q50 110 70 100 L75 120 L25 120 Z" fill="#7D9EC0" /> <!-- Rok Abu-abu -->
+                </svg>
+            </div>
+            
+            <h1 class="text-2xl sm:text-3xl font-bold text-gray-800">Pengumuman Kelulusan</h1>
+            <h2 class="text-lg text-gray-600 font-semibold tracking-wide">SMA NEGERI 1 TAYAN HILIR</h2>
+        </div>
+
+        <!-- Halaman Pencarian Data -->
+        <div id="view-search" class="fade-in relative z-10">
+            <p class="text-center text-sm text-gray-500 mb-6">Silakan masukkan Nama Lengkap dan Tanggal Lahir Anda sesuai data sekolah.</p>
+            
+            <form id="searchForm" class="space-y-5" onsubmit="handleSearch(event)">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Nama Lengkap</label>
+                    <input type="text" id="inputNama" required placeholder="Contoh: ANDI SAPUTRA" 
+                           class="w-full px-4 py-3 rounded-xl border border-pastel-blue bg-white focus:outline-none focus:ring-4 focus:ring-pastel-purple/50 transition duration-200">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Tanggal Lahir</label>
+                    <input type="date" id="inputTanggal" required 
+                           class="w-full px-4 py-3 rounded-xl border border-pastel-blue bg-white focus:outline-none focus:ring-4 focus:ring-pastel-purple/50 transition duration-200 text-gray-700">
+                </div>
+
+                <div class="pt-2 text-center text-sm text-red-500 font-medium hidden" id="errorMessage">
+                    Data tidak ditemukan. Pastikan nama dan tanggal lahir sudah benar.
+                </div>
+
+                <button type="submit" class="w-full py-3.5 px-4 bg-gradient-to-r from-blue-400 to-indigo-400 hover:from-blue-500 hover:to-indigo-500 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    Lihat Hasil Kelulusan
+                </button>
+            </form>
+        </div>
+
+        <!-- Halaman Hasil Kelulusan -->
+        <div id="view-result" class="hidden fade-in relative z-10">
+            <div class="border-2 border-dashed border-gray-300 rounded-2xl p-6 sm:p-8 bg-white print:border-none print:p-0">
+                
+                <div class="text-center mb-6">
+                    <p class="text-sm font-semibold text-gray-500 uppercase tracking-widest no-print">Status Kelulusan</p>
+                    <div id="statusBadge" class="inline-block mt-2 px-6 py-2 rounded-full text-2xl font-black tracking-wider shadow-sm">
+                        <!-- Status LULUS / TIDAK LULUS -->
+                    </div>
+                </div>
+
+                <div class="space-y-4 text-sm sm:text-base">
+                    <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-3">
+                        <span class="sm:w-1/3 font-semibold text-gray-600">Nama Siswa</span>
+                        <span class="sm:w-2/3 font-bold text-gray-800 uppercase" id="resNama">-</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-3">
+                        <span class="sm:w-1/3 font-semibold text-gray-600">Tempat, Tgl Lahir</span>
+                        <span class="sm:w-2/3 text-gray-800" id="resTTL">-</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-3">
+                        <span class="sm:w-1/3 font-semibold text-gray-600">NIS / NISN</span>
+                        <span class="sm:w-2/3 text-gray-800" id="resNISN">-</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-3">
+                        <span class="sm:w-1/3 font-semibold text-gray-600">Kurikulum</span>
+                        <span class="sm:w-2/3 text-gray-800" id="resKurikulum">-</span>
+                    </div>
+                </div>
+
+                <div id="pesanTambahan" class="mt-6 p-4 rounded-xl text-center text-sm font-medium bg-gray-50 border border-gray-200">
+                    <!-- Pesan khusus Lulus/Tidak Lulus -->
+                </div>
+            </div>
+
+            <!-- Tombol Navigasi Pasca Hasil -->
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 no-print">
+                <a id="btnDownloadDokumen" href="#" target="_blank" class="hidden flex-1 py-3 px-4 bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-xl shadow-md transition-colors duration-200 flex items-center justify-center gap-2 text-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    Unduh SKL (PDF)
+                </a>
+                <button onclick="resetView()" class="flex-1 py-3 px-4 bg-gray-200 hover:bg-gray-300 text-gray-700 font-bold rounded-xl shadow-md transition-colors duration-200">
+                    Cek Nama Lain
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Script Logika Aplikasi -->
+    <script>
+        // Database Siswa Statis
+        const dataSiswa = [
+            { nama: "ADITIA", tempatLahir: "Perupuk", tanggalLahir: "2006-10-20", nis: "0235511", nisn: "0035745335", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1RCeQ2Efjuc3bge1-jQU0YSTxmHTpN85m/view?usp=drive_link" },
+            { nama: "ARGA ADI SANTOSA", tempatLahir: "Semuntai", tanggalLahir: "2008-07-18", nis: "0235526", nisn: "0081971483", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1kFZueTOCgdJ34yAG4CpkcXoMXZZA4nPi/view?usp=sharing" },
+            { nama: "ARIANTO", tempatLahir: "Padu", tanggalLahir: "2007-02-05", nis: "0235527", nisn: "0075156047", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1uviH7Nhw-xjSBo_lpt7-rXSJ9ukym1NH/view?usp=drive_link" },
+            { nama: "AZZUHRI FADHILLAH", tempatLahir: "Tayan", tanggalLahir: "2007-12-26", nis: "0235534", nisn: "0074152628", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1QggXUtfgBaKVOmUMFOeF9fdv_TJtsJsf/view?usp=drive_link" },
+            { nama: "BAGAS SATRIA", tempatLahir: "Cingka", tanggalLahir: "2009-01-07", nis: "0235535", nisn: "0081159841", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/12mRnwLha8dWcvchHV0LIOw-BprJZyL-M/view?usp=drive_link" },
+            { nama: "CHELSIANA", tempatLahir: "Balai Ingin", tanggalLahir: "2008-03-09", nis: "0235549", nisn: "0085181920", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1RksTMQodMpv2k6mm9_GpwzKfNOAFgq9H/view?usp=drive_link" },
+            { nama: "DJOVA MUJIJAT", tempatLahir: "Bhakti Jaya", tanggalLahir: "2008-10-04", nis: "0246012", nisn: "0085330543", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1ax60qD4HWq9925Cg_oq7E3TV6t_USzmh/view?usp=drive_link" },
+            { nama: "DWIFA OKTAPRIATI", tempatLahir: "Tayan", tanggalLahir: "2008-10-25", nis: "0235565", nisn: "0082304350", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1r53L9Sx9U-578OQTXymhkCPdArx41FuM/view?usp=drive_link" },
+            { nama: "ENI ANDRIANI", tempatLahir: "Tayan", tanggalLahir: "2008-01-09", nis: "0235572", nisn: "0084978388", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1MXC_NYOsilxQiu_KQJJvnMoibOcM3kbL/view?usp=drive_link" },
+            { nama: "FEBRI NURIAR MUDI", tempatLahir: "Pontianak", tanggalLahir: "2008-02-06", nis: "0235580", nisn: "0082951265", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1cwBp30mjhggRUFAM2inxGo6j4tvw4PwG/view?usp=drive_link" },
+            { nama: "GALIH SUGARA", tempatLahir: "Tayan", tanggalLahir: "2008-08-12", nis: "0235586", nisn: "0088266913", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1s4y8kf8XKsABPIUBl-kxaEjZ-LYDHsgl/view?usp=drive_link" },
+            { nama: "HANI KARTIKA LAILI", tempatLahir: "Tayan", tanggalLahir: "2008-04-20", nis: "0235591", nisn: "0089808207", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1v7lqp2seEtT8jzX_vRTWdDRJV7Jrfvww/view?usp=drive_link" },
+            { nama: "JULI RIANTO", tempatLahir: "Tayan", tanggalLahir: "2007-11-18", nis: "0235607", nisn: "0079601630", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1BaC4CQdUHKIwTi8QPkknQ0xWb8OZvn6G/view?usp=drive_link" },
+            { nama: "KALILA AZAHRA", tempatLahir: "Penjemur", tanggalLahir: "2007-03-24", nis: "0235612", nisn: "0078118698", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1KcqxPcsDaCUDai1OEdU9ry7IYN0dg1Ij/view?usp=drive_link" },
+            { nama: "KEISA PUTRI ADHA", tempatLahir: "Tayan", tanggalLahir: "2007-12-21", nis: "0235614", nisn: "0072030783", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1AQC-KArznLEeqvcA7G6iHzziI6ETWyD0/view?usp=drive_link" },
+            { nama: "KERENHAPUKH", tempatLahir: "Cempedak", tanggalLahir: "2008-05-12", nis: "0235615", nisn: "0081003598", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1mrw7QhLBhvh6efVWtf0ift4WxbBIYGjq/view?usp=drive_link" },
+            { nama: "LAKEISHA ZAHRA ADITYA", tempatLahir: "Tayan", tanggalLahir: "2007-12-16", nis: "0235624", nisn: "0072798014", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1shiTrrJxM0sXlBijOBkNVAjC9dmuow9g/view?usp=drive_link" },
+            { nama: "MARDIANA", tempatLahir: "Sei Kunyit", tanggalLahir: "2008-11-17", nis: "0235631", nisn: "0084520474", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/15NN77UBXsxqz6ZR2LxOFbgxcY8K4E3P5/view?usp=drive_link" },
+            { nama: "MAULIDIA LAILATUN NISA", tempatLahir: "Sungai Dekan", tanggalLahir: "2008-02-25", nis: "0235638", nisn: "0081555501", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1N7xYiGI1cn961GOw-e1zZoZ38sm35kT8/view?usp=drive_link" },
+            { nama: "MERI SRI WAHYUNI", tempatLahir: "Pontianak", tanggalLahir: "2008-03-23", nis: "0235640", nisn: "0087582909", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1YTZnF4r3pftEga8My-EpgEFcoUdFNMyS/view?usp=drive_link" },
+            { nama: "MUHAMMAD AIDIL", tempatLahir: "Tayan", tanggalLahir: "2008-10-01", nis: "0235647", nisn: "0089799533", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1ZiLFPwjprPG1_dvF9lzy-BluIw-E_o_q/view?usp=drive_link" },
+            { nama: "NAFTALI HANAFILIA", tempatLahir: "Tayan", tanggalLahir: "2008-06-07", nis: "0235657", nisn: "0077112823", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/13mMHCcnWS6HnSppeo-FRi7OJCcmquffj/view?usp=drive_link" },
+            { nama: "NASYWA APRILYA", tempatLahir: "Tayan", tanggalLahir: "2008-04-11", nis: "0235659", nisn: "0089352095", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1d9u0dA6U9TQCpOUiwdLZSp6yXPfALcwx/view?usp=drive_link" },
+            { nama: "NESIN", tempatLahir: "Sebemban", tanggalLahir: "2007-12-10", nis: "0235664", nisn: "0076120952", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1wqRSgWo1y-N5n0Ddpm-VGo1eQLiHguz1/view?usp=drive_link" },
+            { nama: "NOEL FEIVEL TINDAS", tempatLahir: "Makassar", tanggalLahir: "2008-12-24", nis: "0235665", nisn: "0088309455", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/18jJcL6bQQ6davO98xHWi8kTwgpmPzWSq/view?usp=drive_link" },
+            { nama: "OKTAYANA PRYADI", tempatLahir: "Sungai Bakau Kecil", tanggalLahir: "2008-10-29", nis: "0235669", nisn: "0083132289", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1589x4GkGEZ4jJBKa20LzoQBOKxQqv3yV/view?usp=drive_link" },
+            { nama: "PRIMA BIMANTARA", tempatLahir: "Tayan", tanggalLahir: "2008-04-01", nis: "0235677", nisn: "0081088649", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1qiDFHMmKTSjdgZN5lNkRUDfrthuViXEl/view?usp=drive_link" },
+            { nama: "RARA FUJI", tempatLahir: "Tayan", tanggalLahir: "2008-01-09", nis: "0235688", nisn: "0085049240", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1sNxUvHxYeuqS1GvoPz9-U-8Od8Xs9uWo/view?usp=drive_link" },
+            { nama: "SULTAN AZLANSYAH", tempatLahir: "Pontianak", tanggalLahir: "2007-12-17", nis: "0235719", nisn: "0077429301", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1Jp5JvHXpzwAF4SP31M9PiK-8jMLcPcFb/view?usp=drive_link" },
+            { nama: "VEBINUS CHAROL", tempatLahir: "Beringin Dalam", tanggalLahir: "2008-02-02", nis: "0235729", nisn: "0088408925", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/11BQPFcIBINFB9y4-7PaRsN_w4SoHv535/view?usp=drive_link" },
+            { nama: "VERA VERONIKA", tempatLahir: "Tayan", tanggalLahir: "2008-09-22", nis: "0235730", nisn: "0088991512", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1Umd-4Ienv4HBp96Rmvp8rP8D_qxD2hjn/view?usp=drive_link" },
+            { nama: "WIKA AMANDA PUTRI", tempatLahir: "Tayan", tanggalLahir: "2008-08-29", nis: "0235744", nisn: "0087491001", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1Ng_KKHuPGdHnzSEpdJ84Z-5v-hpgGmy9/view?usp=drive_link" },
+            { nama: "YUDA PRATAMA", tempatLahir: "Belungai Dalam", tanggalLahir: "2008-03-01", nis: "0235752", nisn: "0086277470", kurikulum: "Kurikulum Merdeka", status: "LULUS", linkDokumen: "https://drive.google.com/file/d/1Ka8x7UxYTDYvXzBXY_XJaDnQieYytH22/view?usp=drive_link" }
+        ];
+
+        // Fungsi format tanggal ke Bahasa Indonesia
+        function formatTanggal(tanggalString) {
+            const bulanIndo = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+            const date = new Date(tanggalString);
+            const hari = date.getDate();
+            const bulan = bulanIndo[date.getMonth()];
+            const tahun = date.getFullYear();
+            return `${hari} ${bulan} ${tahun}`;
+        }
+
+        // Fungsi pencarian data siswa
+        function handleSearch(event) {
+            event.preventDefault();
+            const inputNama = document.getElementById('inputNama').value.trim().toUpperCase();
+            const inputTanggal = document.getElementById('inputTanggal').value;
+            const errorMessage = document.getElementById('errorMessage');
+            errorMessage.classList.add('hidden');
+
+            const siswaDitemukan = dataSiswa.find(siswa => 
+                siswa.nama === inputNama && siswa.tanggalLahir === inputTanggal
+            );
+
+            if (siswaDitemukan) {
+                tampilkanHasil(siswaDitemukan);
+            } else {
+                errorMessage.classList.remove('hidden');
+            }
+        }
+
+        // Menampilkan hasil pencarian ke UI
+        function tampilkanHasil(data) {
+            document.getElementById('view-search').classList.add('hidden');
+            document.getElementById('view-result').classList.remove('hidden');
+
+            document.getElementById('resNama').innerText = data.nama;
+            document.getElementById('resTTL').innerText = `${data.tempatLahir}, ${formatTanggal(data.tanggalLahir)}`;
+            document.getElementById('resNISN').innerText = `${data.nis} / ${data.nisn}`;
+            document.getElementById('resKurikulum').innerText = data.kurikulum;
+
+            const badge = document.getElementById('statusBadge');
+            const pesan = document.getElementById('pesanTambahan');
+            const btnDownload = document.getElementById('btnDownloadDokumen');
+            
+            if (data.status === "LULUS") {
+                badge.innerText = "LULUS";
+                badge.className = "inline-block mt-2 px-6 py-2 rounded-full text-2xl font-black tracking-wider shadow-sm bg-green-100 text-green-600";
+                pesan.innerHTML = "Selamat! Anda dinyatakan Lulus. Silakan unduh SKL Anda untuk keperluan administrasi selanjutnya.";
+                pesan.className = "mt-6 p-4 rounded-xl text-center text-sm font-medium bg-green-50 text-green-700 border border-green-200 no-print";
+                
+                if (data.linkDokumen) {
+                    btnDownload.href = data.linkDokumen;
+                    btnDownload.classList.remove('hidden');
+                } else {
+                    btnDownload.classList.add('hidden');
+                }
+            } else {
+                badge.innerText = "TIDAK LULUS";
+                badge.className = "inline-block mt-2 px-6 py-2 rounded-full text-2xl font-black tracking-wider shadow-sm bg-red-100 text-red-600";
+                pesan.innerHTML = "Tetap semangat, hasil ini bukan akhir dari segalanya. Silakan hubungi wali kelas untuk informasi lebih lanjut.";
+                pesan.className = "mt-6 p-4 rounded-xl text-center text-sm font-medium bg-red-50 text-red-700 border border-red-200 no-print";
+                btnDownload.classList.add('hidden');
+            }
+        }
+
+        // Mengembalikan tampilan ke form pencarian
+        function resetView() {
+            document.getElementById('view-result').classList.add('hidden');
+            document.getElementById('view-search').classList.remove('hidden');
+            document.getElementById('searchForm').reset();
+            document.getElementById('errorMessage').classList.add('hidden');
+            document.getElementById('btnDownloadDokumen').classList.add('hidden');
+            document.getElementById('inputNama').focus();
+        }
+    </script>
+</body>
+</html>
